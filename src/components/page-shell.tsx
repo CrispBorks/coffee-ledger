@@ -63,16 +63,7 @@ export function SiteFooter() {
       >
         Yash
       </a>{" "}
-      · Made with{" "}
-      <a
-        className="underline underline-offset-2 hover:text-foreground"
-        href="https://claude.ai/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Claude
-      </a>
-      .
+      ·
     </footer>
   );
 }
